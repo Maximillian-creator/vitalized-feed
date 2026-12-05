@@ -54,7 +54,7 @@
     <price>17.20</price>
     <cost>10.95</cost>
     <available>true</available>
-    <quantity>378</quantity>
+    <quantity>359</quantity>
   </product>
   <product>
     <sku>01541</sku>
@@ -62,7 +62,7 @@
     <price>25.46</price>
     <cost>16.19</cost>
     <available>true</available>
-    <quantity>70</quantity>
+    <quantity>66</quantity>
   </product>
   <product>
     <sku>01624</sku>
@@ -78,7 +78,7 @@
     <price>19.50</price>
     <cost>12.39</cost>
     <available>true</available>
-    <quantity>999</quantity>
+    <quantity>985</quantity>
   </product>
   <product>
     <sku>01671</sku>
@@ -126,7 +126,7 @@
     <price>56.60</price>
     <cost>36.02</cost>
     <available>true</available>
-    <quantity>635</quantity>
+    <quantity>626</quantity>
   </product>
   <product>
     <sku>01438</sku>
@@ -166,15 +166,7 @@
     <price>30.61</price>
     <cost>19.66</cost>
     <available>true</available>
-    <quantity>40</quantity>
-  </product>
-  <product>
-    <sku>01437</sku>
-    <barcode>0737870143734</barcode>
-    <price>31.40</price>
-    <cost>20.02</cost>
-    <available>true</available>
-    <quantity>383</quantity>
+    <quantity>34</quantity>
   </product>
   <product>
     <sku>00965</sku>
@@ -190,7 +182,7 @@
     <price>19.39</price>
     <cost>12.45</cost>
     <available>true</available>
-    <quantity>7</quantity>
+    <quantity>5</quantity>
   </product>
   <product>
     <sku>01603</sku>
@@ -198,7 +190,7 @@
     <price>42.32</price>
     <cost>25.05</cost>
     <available>true</available>
-    <quantity>935</quantity>
+    <quantity>884</quantity>
   </product>
   <product>
     <sku>00888</sku>
@@ -230,7 +222,7 @@
     <price>40.50</price>
     <cost>25.86</cost>
     <available>true</available>
-    <quantity>74</quantity>
+    <quantity>69</quantity>
   </product>
   <product>
     <sku>01676</sku>
@@ -262,7 +254,7 @@
     <price>21.95</price>
     <cost>13.96</cost>
     <available>true</available>
-    <quantity>31</quantity>
+    <quantity>30</quantity>
   </product>
   <product>
     <sku>01706</sku>
@@ -278,7 +270,7 @@
     <price>37.93</price>
     <cost>24.36</cost>
     <available>true</available>
-    <quantity>54</quantity>
+    <quantity>50</quantity>
   </product>
   <product>
     <sku>01514</sku>
@@ -286,7 +278,7 @@
     <price>37.90</price>
     <cost>24.13</cost>
     <available>true</available>
-    <quantity>254</quantity>
+    <quantity>253</quantity>
   </product>
   <product>
     <sku>00972</sku>
@@ -318,7 +310,7 @@
     <price>32.31</price>
     <cost>20.75</cost>
     <available>true</available>
-    <quantity>45</quantity>
+    <quantity>43</quantity>
   </product>
   <product>
     <sku>01859</sku>
@@ -374,7 +366,7 @@
     <price>20.79</price>
     <cost>13.35</cost>
     <available>true</available>
-    <quantity>58</quantity>
+    <quantity>50</quantity>
   </product>
   <product>
     <sku>00330</sku>
@@ -382,7 +374,7 @@
     <price>11.60</price>
     <cost>7.43</cost>
     <available>true</available>
-    <quantity>2004</quantity>
+    <quantity>1989</quantity>
   </product>
   <product>
     <sku>01668</sku>
@@ -390,7 +382,7 @@
     <price>8.86</price>
     <cost>5.69</cost>
     <available>true</available>
-    <quantity>501</quantity>
+    <quantity>499</quantity>
   </product>
   <product>
     <sku>01788</sku>
@@ -398,7 +390,7 @@
     <price>11.32</price>
     <cost>7.27</cost>
     <available>true</available>
-    <quantity>615</quantity>
+    <quantity>611</quantity>
   </product>
   <product>
     <sku>01513</sku>
@@ -414,7 +406,7 @@
     <price>45.53</price>
     <cost>29.24</cost>
     <available>true</available>
-    <quantity>80</quantity>
+    <quantity>79</quantity>
   </product>
   <product>
     <sku>01811</sku>
@@ -446,7 +438,7 @@
     <price>17.33</price>
     <cost>11.13</cost>
     <available>true</available>
-    <quantity>118</quantity>
+    <quantity>111</quantity>
   </product>
   <product>
     <sku>01209</sku>
@@ -494,7 +486,7 @@
     <price>16.20</price>
     <cost>10.33</cost>
     <available>true</available>
-    <quantity>629</quantity>
+    <quantity>621</quantity>
   </product>
   <product>
     <sku>01561</sku>
@@ -510,7 +502,7 @@
     <price>8.90</price>
     <cost>5.72</cost>
     <available>true</available>
-    <quantity>441</quantity>
+    <quantity>431</quantity>
   </product>
   <product>
     <sku>01677</sku>
@@ -534,7 +526,7 @@
     <price>25.00</price>
     <cost>15.92</cost>
     <available>true</available>
-    <quantity>313</quantity>
+    <quantity>310</quantity>
   </product>
   <product>
     <sku>01778</sku>
@@ -542,7 +534,7 @@
     <price>14.40</price>
     <cost>9.18</cost>
     <available>true</available>
-    <quantity>84</quantity>
+    <quantity>80</quantity>
   </product>
   <product>
     <sku>01803</sku>
@@ -606,7 +598,7 @@
     <price>23.90</price>
     <cost>15.21</cost>
     <available>true</available>
-    <quantity>57</quantity>
+    <quantity>56</quantity>
   </product>
   <product>
     <sku>01789</sku>
@@ -614,7 +606,7 @@
     <price>16.30</price>
     <cost>10.38</cost>
     <available>true</available>
-    <quantity>198</quantity>
+    <quantity>191</quantity>
   </product>
   <product>
     <sku>01790</sku>
@@ -662,7 +654,7 @@
     <price>9.85</price>
     <cost>8.27</cost>
     <available>true</available>
-    <quantity>571</quantity>
+    <quantity>559</quantity>
   </product>
   <product>
     <sku>01400</sku>
@@ -686,7 +678,7 @@
     <price>24.12</price>
     <cost>15.49</cost>
     <available>true</available>
-    <quantity>48</quantity>
+    <quantity>47</quantity>
   </product>
   <product>
     <sku>01674</sku>
@@ -710,7 +702,7 @@
     <price>26.00</price>
     <cost>16.52</cost>
     <available>true</available>
-    <quantity>145</quantity>
+    <quantity>134</quantity>
   </product>
   <product>
     <sku>01651</sku>
@@ -734,7 +726,7 @@
     <price>47.51</price>
     <cost>30.51</cost>
     <available>true</available>
-    <quantity>59</quantity>
+    <quantity>58</quantity>
   </product>
   <product>
     <sku>01006</sku>
@@ -766,7 +758,7 @@
     <price>13.03</price>
     <cost>8.37</cost>
     <available>true</available>
-    <quantity>51</quantity>
+    <quantity>32</quantity>
   </product>
   <product>
     <sku>01900</sku>
@@ -814,7 +806,7 @@
     <price>14.10</price>
     <cost>8.98</cost>
     <available>true</available>
-    <quantity>383</quantity>
+    <quantity>382</quantity>
   </product>
   <product>
     <sku>02022</sku>
@@ -838,7 +830,7 @@
     <price>47.13</price>
     <cost>30.27</cost>
     <available>true</available>
-    <quantity>65</quantity>
+    <quantity>64</quantity>
   </product>
   <product>
     <sku>02003</sku>
@@ -870,15 +862,15 @@
     <price>19.20</price>
     <cost>12.33</cost>
     <available>true</available>
-    <quantity>58</quantity>
+    <quantity>56</quantity>
   </product>
   <product>
     <sku>01929</sku>
     <barcode>737870192961</barcode>
     <price>47.90</price>
     <cost>30.46</cost>
-    <available>true</available>
-    <quantity>2</quantity>
+    <available>false</available>
+    <quantity/>
   </product>
   <product>
     <sku>01842</sku>
@@ -1022,7 +1014,7 @@
     <price>57.40</price>
     <cost>31.31</cost>
     <available>true</available>
-    <quantity>131</quantity>
+    <quantity>126</quantity>
   </product>
   <product>
     <sku>20004</sku>
@@ -1030,7 +1022,7 @@
     <price>51.90</price>
     <cost>28.33</cost>
     <available>true</available>
-    <quantity>250</quantity>
+    <quantity>252</quantity>
   </product>
   <product>
     <sku>60001</sku>
@@ -1046,7 +1038,7 @@
     <price>58.40</price>
     <cost>31.89</cost>
     <available>true</available>
-    <quantity>130</quantity>
+    <quantity>135</quantity>
   </product>
   <product>
     <sku>60005</sku>
@@ -1054,7 +1046,7 @@
     <price>56.55</price>
     <cost>31.13</cost>
     <available>true</available>
-    <quantity>128</quantity>
+    <quantity>123</quantity>
   </product>
   <product>
     <sku>20005</sku>
@@ -1062,7 +1054,7 @@
     <price>63.15</price>
     <cost>34.76</cost>
     <available>true</available>
-    <quantity>181</quantity>
+    <quantity>180</quantity>
   </product>
   <product>
     <sku>02102</sku>
@@ -1078,7 +1070,7 @@
     <price>57.40</price>
     <cost>31.31</cost>
     <available>true</available>
-    <quantity>110</quantity>
+    <quantity>108</quantity>
   </product>
   <product>
     <sku>02028</sku>
@@ -1102,7 +1094,7 @@
     <price>22.11</price>
     <cost>14.20</cost>
     <available>true</available>
-    <quantity>74</quantity>
+    <quantity>72</quantity>
   </product>
   <product>
     <sku>01951</sku>
@@ -1118,7 +1110,7 @@
     <price>43.31</price>
     <cost>25.63</cost>
     <available>true</available>
-    <quantity>121</quantity>
+    <quantity>110</quantity>
   </product>
   <product>
     <sku>02127</sku>
@@ -1177,6 +1169,14 @@
     <quantity>10</quantity>
   </product>
   <product>
+    <sku>01431</sku>
+    <barcode>737870143123</barcode>
+    <price>56.50</price>
+    <cost>35.96</cost>
+    <available>true</available>
+    <quantity>501</quantity>
+  </product>
+  <product>
     <sku>01963</sku>
     <barcode>0737870196327</barcode>
     <price>24.74</price>
@@ -1214,7 +1214,7 @@
     <price>26.00</price>
     <cost>16.52</cost>
     <available>true</available>
-    <quantity>122</quantity>
+    <quantity>119</quantity>
   </product>
   <product>
     <sku>02234</sku>
@@ -1222,7 +1222,7 @@
     <price>13.40</price>
     <cost>8.56</cost>
     <available>true</available>
-    <quantity>618</quantity>
+    <quantity>604</quantity>
   </product>
   <product>
     <sku>02230</sku>
@@ -1230,7 +1230,7 @@
     <price>38.50</price>
     <cost>24.50</cost>
     <available>true</available>
-    <quantity>171</quantity>
+    <quantity>170</quantity>
   </product>
   <product>
     <sku>60024</sku>
@@ -1246,7 +1246,7 @@
     <price>14.50</price>
     <cost>9.32</cost>
     <available>true</available>
-    <quantity>770</quantity>
+    <quantity>764</quantity>
   </product>
   <product>
     <sku>60025</sku>
@@ -1262,7 +1262,7 @@
     <price>94.80</price>
     <cost>51.71</cost>
     <available>true</available>
-    <quantity>82</quantity>
+    <quantity>77</quantity>
   </product>
   <product>
     <sku>02232</sku>
@@ -1278,7 +1278,7 @@
     <price>30.50</price>
     <cost>17.59</cost>
     <available>true</available>
-    <quantity>176</quantity>
+    <quantity>175</quantity>
   </product>
   <product>
     <sku>02211</sku>
@@ -1302,7 +1302,7 @@
     <price>32.10</price>
     <cost>20.41</cost>
     <available>true</available>
-    <quantity>70</quantity>
+    <quantity>66</quantity>
   </product>
   <product>
     <sku>60031</sku>
@@ -1334,7 +1334,7 @@
     <price>38.62</price>
     <cost>24.80</cost>
     <available>true</available>
-    <quantity>19</quantity>
+    <quantity>18</quantity>
   </product>
   <product>
     <sku>02300</sku>
@@ -1422,7 +1422,7 @@
     <price>26.40</price>
     <cost>16.80</cost>
     <available>true</available>
-    <quantity>199</quantity>
+    <quantity>191</quantity>
   </product>
   <product>
     <sku>01945EU</sku>
@@ -1430,7 +1430,7 @@
     <price>15.30</price>
     <cost>9.75</cost>
     <available>true</available>
-    <quantity>6721</quantity>
+    <quantity>6679</quantity>
   </product>
   <product>
     <sku>02314EU</sku>
@@ -1438,7 +1438,7 @@
     <price>29.68</price>
     <cost>19.06</cost>
     <available>true</available>
-    <quantity>153</quantity>
+    <quantity>119</quantity>
   </product>
   <product>
     <sku>02317EU</sku>
@@ -1486,7 +1486,7 @@
     <price>22.50</price>
     <cost>14.31</cost>
     <available>true</available>
-    <quantity>2297</quantity>
+    <quantity>2274</quantity>
   </product>
   <product>
     <sku>02292</sku>
@@ -1550,7 +1550,7 @@
     <price>59.30</price>
     <cost>36.72</cost>
     <available>true</available>
-    <quantity>1017</quantity>
+    <quantity>985</quantity>
   </product>
   <product>
     <sku>60061</sku>
@@ -1566,7 +1566,7 @@
     <price>69.50</price>
     <cost>36.96</cost>
     <available>true</available>
-    <quantity>173</quantity>
+    <quantity>171</quantity>
   </product>
   <product>
     <sku>02402</sku>
@@ -1590,7 +1590,7 @@
     <price>31.30</price>
     <cost>20.10</cost>
     <available>true</available>
-    <quantity>75</quantity>
+    <quantity>73</quantity>
   </product>
   <product>
     <sku>50013</sku>
@@ -1678,7 +1678,7 @@
     <price>24.07</price>
     <cost>13.25</cost>
     <available>true</available>
-    <quantity>63</quantity>
+    <quantity>61</quantity>
   </product>
   <product>
     <sku>01939</sku>
@@ -1686,7 +1686,7 @@
     <price>16.30</price>
     <cost>10.38</cost>
     <available>true</available>
-    <quantity>332</quantity>
+    <quantity>331</quantity>
   </product>
   <product>
     <sku>60064</sku>
@@ -1694,7 +1694,7 @@
     <price>54.14</price>
     <cost>29.80</cost>
     <available>true</available>
-    <quantity>87</quantity>
+    <quantity>85</quantity>
   </product>
   <product>
     <sku>02414</sku>
@@ -1710,7 +1710,7 @@
     <price>17.02</price>
     <cost>10.93</cost>
     <available>true</available>
-    <quantity>68</quantity>
+    <quantity>67</quantity>
   </product>
   <product>
     <sku>02420</sku>
@@ -1742,7 +1742,7 @@
     <price>27.23</price>
     <cost>16.86</cost>
     <available>true</available>
-    <quantity>3995</quantity>
+    <quantity>3988</quantity>
   </product>
   <product>
     <sku>02423</sku>
@@ -1766,7 +1766,7 @@
     <price>38.30</price>
     <cost>24.39</cost>
     <available>true</available>
-    <quantity>453</quantity>
+    <quantity>450</quantity>
   </product>
   <product>
     <sku>01751EU</sku>
@@ -1782,7 +1782,7 @@
     <price>38.20</price>
     <cost>24.30</cost>
     <available>true</available>
-    <quantity>545</quantity>
+    <quantity>540</quantity>
   </product>
   <product>
     <sku>01982EU</sku>
@@ -1790,7 +1790,7 @@
     <price>45.40</price>
     <cost>28.90</cost>
     <available>true</available>
-    <quantity>1161</quantity>
+    <quantity>1151</quantity>
   </product>
   <product>
     <sku>01988EU</sku>
@@ -1798,7 +1798,7 @@
     <price>53.20</price>
     <cost>33.84</cost>
     <available>true</available>
-    <quantity>1449</quantity>
+    <quantity>1445</quantity>
   </product>
   <product>
     <sku>01217EU</sku>
@@ -1822,7 +1822,7 @@
     <price>33.70</price>
     <cost>21.43</cost>
     <available>true</available>
-    <quantity>136</quantity>
+    <quantity>135</quantity>
   </product>
   <product>
     <sku>00451EU</sku>
@@ -1830,7 +1830,7 @@
     <price>15.00</price>
     <cost>9.59</cost>
     <available>true</available>
-    <quantity>189</quantity>
+    <quantity>184</quantity>
   </product>
   <product>
     <sku>02228EU</sku>
@@ -1846,7 +1846,7 @@
     <price>84.00</price>
     <cost>45.78</cost>
     <available>true</available>
-    <quantity>2234</quantity>
+    <quantity>2229</quantity>
   </product>
   <product>
     <sku>02422</sku>
@@ -1862,7 +1862,7 @@
     <price>30.50</price>
     <cost>19.40</cost>
     <available>true</available>
-    <quantity>590</quantity>
+    <quantity>587</quantity>
   </product>
   <product>
     <sku>01813EU</sku>
@@ -1870,7 +1870,7 @@
     <price>14.70</price>
     <cost>9.36</cost>
     <available>true</available>
-    <quantity>1128</quantity>
+    <quantity>1126</quantity>
   </product>
   <product>
     <sku>01936EU</sku>
@@ -2014,7 +2014,7 @@
     <price>32.50</price>
     <cost>20.68</cost>
     <available>true</available>
-    <quantity>375</quantity>
+    <quantity>374</quantity>
   </product>
   <product>
     <sku>02504</sku>
@@ -2086,7 +2086,7 @@
     <price>79.35</price>
     <cost>43.68</cost>
     <available>true</available>
-    <quantity>37</quantity>
+    <quantity>44</quantity>
   </product>
   <product>
     <sku>60009EU</sku>
@@ -2094,7 +2094,7 @@
     <price>62.50</price>
     <cost>34.13</cost>
     <available>true</available>
-    <quantity>669</quantity>
+    <quantity>623</quantity>
   </product>
   <product>
     <sku>02511</sku>
@@ -2126,7 +2126,7 @@
     <price>24.60</price>
     <cost>15.69</cost>
     <available>true</available>
-    <quantity>60</quantity>
+    <quantity>59</quantity>
   </product>
   <product>
     <sku>02514</sku>
@@ -2150,7 +2150,7 @@
     <price>18.80</price>
     <cost>11.98</cost>
     <available>true</available>
-    <quantity>835</quantity>
+    <quantity>833</quantity>
   </product>
   <product>
     <sku>01753EU</sku>
@@ -2166,7 +2166,7 @@
     <price>38.20</price>
     <cost>24.31</cost>
     <available>true</available>
-    <quantity>1857</quantity>
+    <quantity>1828</quantity>
   </product>
   <product>
     <sku>01986EU</sku>
@@ -2174,7 +2174,7 @@
     <price>46.20</price>
     <cost>29.43</cost>
     <available>true</available>
-    <quantity>1056</quantity>
+    <quantity>1047</quantity>
   </product>
   <product>
     <sku>02312</sku>
@@ -2190,7 +2190,7 @@
     <price>28.50</price>
     <cost>18.16</cost>
     <available>true</available>
-    <quantity>144</quantity>
+    <quantity>141</quantity>
   </product>
   <product>
     <sku>60022EU</sku>
@@ -2198,7 +2198,7 @@
     <price>144.90</price>
     <cost>83.04</cost>
     <available>true</available>
-    <quantity>138</quantity>
+    <quantity>137</quantity>
   </product>
   <product>
     <sku>00329EU</sku>
@@ -2214,7 +2214,7 @@
     <price>12.50</price>
     <cost>8.00</cost>
     <available>true</available>
-    <quantity>306</quantity>
+    <quantity>305</quantity>
   </product>
   <product>
     <sku>01208EU</sku>
@@ -2230,7 +2230,7 @@
     <price>89.20</price>
     <cost>56.75</cost>
     <available>true</available>
-    <quantity>147</quantity>
+    <quantity>149</quantity>
   </product>
   <product>
     <sku>01863EU</sku>
@@ -2246,7 +2246,7 @@
     <price>19.30</price>
     <cost>12.29</cost>
     <available>true</available>
-    <quantity>825</quantity>
+    <quantity>822</quantity>
   </product>
   <product>
     <sku>02107EU</sku>
@@ -2262,7 +2262,7 @@
     <price>56.90</price>
     <cost>34.88</cost>
     <available>true</available>
-    <quantity>2205</quantity>
+    <quantity>2203</quantity>
   </product>
   <product>
     <sku>01630C</sku>
@@ -2278,7 +2278,7 @@
     <price>40.00</price>
     <cost>25.43</cost>
     <available>true</available>
-    <quantity>761</quantity>
+    <quantity>759</quantity>
   </product>
   <product>
     <sku>02526</sku>
@@ -2302,7 +2302,7 @@
     <price>39.00</price>
     <cost>20.73</cost>
     <available>true</available>
-    <quantity>529</quantity>
+    <quantity>471</quantity>
   </product>
   <product>
     <sku>20002EU</sku>
@@ -2310,7 +2310,7 @@
     <price>50.00</price>
     <cost>26.63</cost>
     <available>true</available>
-    <quantity>2790</quantity>
+    <quantity>2778</quantity>
   </product>
   <product>
     <sku>60006EU</sku>
@@ -2318,7 +2318,7 @@
     <price>43.10</price>
     <cost>23.04</cost>
     <available>true</available>
-    <quantity>2070</quantity>
+    <quantity>2068</quantity>
   </product>
   <product>
     <sku>60010EU</sku>
@@ -2326,7 +2326,7 @@
     <price>38.20</price>
     <cost>20.85</cost>
     <available>true</available>
-    <quantity>130</quantity>
+    <quantity>118</quantity>
   </product>
   <product>
     <sku>60019EU</sku>
@@ -2334,7 +2334,7 @@
     <price>43.10</price>
     <cost>23.53</cost>
     <available>true</available>
-    <quantity>840</quantity>
+    <quantity>830</quantity>
   </product>
   <product>
     <sku>60043EU</sku>
@@ -2358,7 +2358,7 @@
     <price>25.60</price>
     <cost>16.34</cost>
     <available>true</available>
-    <quantity>778</quantity>
+    <quantity>774</quantity>
   </product>
   <product>
     <sku>02407EU</sku>
@@ -2366,7 +2366,7 @@
     <price>36.60</price>
     <cost>23.28</cost>
     <available>true</available>
-    <quantity>560</quantity>
+    <quantity>559</quantity>
   </product>
   <product>
     <sku>02322EU</sku>
@@ -2374,7 +2374,7 @@
     <price>32.70</price>
     <cost>20.82</cost>
     <available>true</available>
-    <quantity>252</quantity>
+    <quantity>251</quantity>
   </product>
   <product>
     <sku>02529</sku>
@@ -2390,7 +2390,7 @@
     <price>25.74</price>
     <cost>16.53</cost>
     <available>true</available>
-    <quantity>8</quantity>
+    <quantity>6</quantity>
   </product>
   <product>
     <sku>02528</sku>
@@ -2405,8 +2405,8 @@
     <barcode>0737870253136</barcode>
     <price>14.84</price>
     <cost>9.53</cost>
-    <available>true</available>
-    <quantity>9</quantity>
+    <available>false</available>
+    <quantity/>
   </product>
   <product>
     <sku>02534</sku>
@@ -2430,7 +2430,7 @@
     <price>46.00</price>
     <cost>29.24</cost>
     <available>true</available>
-    <quantity>29</quantity>
+    <quantity>28</quantity>
   </product>
   <product>
     <sku>02532</sku>
@@ -2454,7 +2454,7 @@
     <price>85.00</price>
     <cost>45.20</cost>
     <available>true</available>
-    <quantity>174</quantity>
+    <quantity>172</quantity>
   </product>
   <product>
     <sku>60091</sku>
@@ -2486,7 +2486,7 @@
     <price>26.50</price>
     <cost>14.31</cost>
     <available>true</available>
-    <quantity>789</quantity>
+    <quantity>768</quantity>
   </product>
   <product>
     <sku>60096</sku>
@@ -2502,7 +2502,7 @@
     <price>31.20</price>
     <cost>19.89</cost>
     <available>true</available>
-    <quantity>40</quantity>
+    <quantity>38</quantity>
   </product>
   <product>
     <sku>02542</sku>
@@ -2550,7 +2550,7 @@
     <price>18.11</price>
     <cost>11.63</cost>
     <available>true</available>
-    <quantity>134</quantity>
+    <quantity>132</quantity>
   </product>
   <product>
     <sku>02550</sku>
@@ -2614,7 +2614,7 @@
     <price>26.63</price>
     <cost>17.10</cost>
     <available>true</available>
-    <quantity>606</quantity>
+    <quantity>604</quantity>
   </product>
   <product>
     <sku>02558</sku>
@@ -2622,7 +2622,7 @@
     <price>65.34</price>
     <cost>41.96</cost>
     <available>true</available>
-    <quantity>179</quantity>
+    <quantity>174</quantity>
   </product>
   <product>
     <sku>40102</sku>
@@ -2638,7 +2638,7 @@
     <price>49.80</price>
     <cost>27.20</cost>
     <available>true</available>
-    <quantity>1136</quantity>
+    <quantity>1125</quantity>
   </product>
   <product>
     <sku>40104</sku>
@@ -2646,7 +2646,7 @@
     <price>34.90</price>
     <cost>19.02</cost>
     <available>true</available>
-    <quantity>771</quantity>
+    <quantity>770</quantity>
   </product>
   <product>
     <sku>40105</sku>
@@ -2678,7 +2678,7 @@
     <price>34.90</price>
     <cost>19.02</cost>
     <available>true</available>
-    <quantity>1956</quantity>
+    <quantity>1954</quantity>
   </product>
   <product>
     <sku>40110</sku>
@@ -2710,7 +2710,7 @@
     <price>21.50</price>
     <cost>11.90</cost>
     <available>true</available>
-    <quantity>716</quantity>
+    <quantity>715</quantity>
   </product>
   <product>
     <sku>40114</sku>
@@ -2734,7 +2734,7 @@
     <price>17.90</price>
     <cost>9.85</cost>
     <available>true</available>
-    <quantity>7547</quantity>
+    <quantity>7546</quantity>
   </product>
   <product>
     <sku>40117</sku>
@@ -2743,6 +2743,14 @@
     <cost>14.26</cost>
     <available>true</available>
     <quantity>2640</quantity>
+  </product>
+  <product>
+    <sku>40108</sku>
+    <barcode>8720648297724</barcode>
+    <price>24.90</price>
+    <cost>13.71</cost>
+    <available>true</available>
+    <quantity>3077</quantity>
   </product>
   <product>
     <sku>40119</sku>
@@ -2767,14 +2775,6 @@
     <cost>24.72</cost>
     <available>true</available>
     <quantity>1460</quantity>
-  </product>
-  <product>
-    <sku>40118</sku>
-    <barcode>8721593211193</barcode>
-    <price>64.90</price>
-    <cost>35.72</cost>
-    <available>true</available>
-    <quantity>784</quantity>
   </product>
   <product>
     <sku>02560</sku>
