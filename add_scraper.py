@@ -105,6 +105,8 @@ def main():
     if not is_test:
         vc.controleer_omvang(len(root.findall("product")), OUTPUT_FILE)
     save_xml(root, out)
+    if not is_test:
+        vc.onthoud_adressen(products)
 
     print(f"⏱️  Klaar in {time.time() - start:.0f}s — {len(products)} producten in de feed")
     print("\n📋 Feed-URL voor Stock Sync (Add products):")

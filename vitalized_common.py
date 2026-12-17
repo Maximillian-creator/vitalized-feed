@@ -157,12 +157,42 @@ NON_PRODUCT_SLUGS = {
 }
 
 
+# Elk adres dat ooit een product opleverde. Groeit alleen aan (zie onthoud_adressen).
+ADRESSEN = "adressen.txt"
+_noodlijst = {"aan": False}
+
+
+def bekende_adressen(pad=None):
+    pad = pad or ADRESSEN
+    if not os.path.exists(pad):
+        return []
+    with open(pad, encoding="utf-8") as f:
+        return [r.strip() for r in f if r.strip()]
+
+
+def onthoud_adressen(products, pad=None):
+    """Nieuwe productadressen erbij; nooit eraf, want een pagina die een dag 404 geeft
+    moet de dag erna gewoon weer meedoen."""
+    pad = pad or ADRESSEN
+    oud = set(bekende_adressen(pad))
+    nieuw = sorted({p["slug"] for p in products} - oud)
+    if nieuw:
+        with open(pad, "w", encoding="utf-8", newline="\n") as f:
+            f.write("\n".join(sorted(oud | set(nieuw))) + "\n")
+        print(f"🗂️  {len(nieuw)} nieuw(e) adres(sen) onthouden: {nieuw[:10]}")
+
+
 def iter_product_slugs(base=PARTNER_BASE):
     """
     Haal alle product-slugs uit de sitemap. Standaard de PARTNERSITE
     (partners.vitalized.com) = het volledige inkoopbare assortiment (~366).
     Filtert grofweg content-pagina's eruit; de echte productcheck (JSON-LD)
     gebeurt tijdens het scrapen.
+
+    Sinds 09-12-2026 is die sitemap een lege lijst, terwijl de productpagina's gewoon werken.
+    Noemt de sitemap minder dan de helft van wat we kennen, dan gaan de bekende adressen mee.
+    Nieuwe producten zien we dan niet; de run meldt dat met een waarschuwing. Bladeren door de
+    merkpagina's (?p=2) doen we niet: hun robots.txt sluit adressen met een vraagteken uit.
     """
     session = make_session()
     # Verplicht: gaf dit [] terug, dan volgde er een lege feed.
@@ -194,6 +224,13 @@ def iter_product_slugs(base=PARTNER_BASE):
             seen.add(slug)
             slugs.append(slug)
         time.sleep(REQUEST_DELAY)
+
+    bekend = bekende_adressen()
+    if len(slugs) < 0.5 * len(bekend):
+        _noodlijst["aan"] = True
+        print(f"::warning::Sitemap van de partnersite noemt {len(slugs)} producten; "
+              f"{len(bekend)} bekende adressen gebruikt. Nieuwe producten worden zo niet gevonden.")
+        slugs += [s for s in bekend if s not in seen]
     return slugs
 
 
@@ -599,8 +636,10 @@ def controleer_omvang(aantal, filepath, tag="<product>"):
             "❌ 0 feed-regels gevonden - feed NIET overschreven. "
             "Meestal een verhuisd domein of gewijzigde sitemap (zie PARTNER_BASE)."
         )
-    if vorig and aantal < vorig * 0.5:
+    # Op de bekende adressen weten we precies wat er hoort te komen: dan een strengere rem.
+    grens = 0.9 if _noodlijst["aan"] else 0.5
+    if vorig and aantal < vorig * grens:
         raise SystemExit(
-            f"❌ Slechts {aantal} van de {vorig} feed-regels gevonden (<50%) - "
+            f"❌ Slechts {aantal} van de {vorig} feed-regels gevonden (<{grens:.0%}) - "
             "feed NIET overschreven. Controleer de bron; forceren kan met FORCE_FEED=1."
         )

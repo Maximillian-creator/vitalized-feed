@@ -100,3 +100,9 @@ python add_scraper.py                     # volledige add-feed
 TEST_SLUG=vitamins-d-k-eu python add_scraper.py   # één product testen
 INSECURE_SSL=1 python add_scraper.py      # achter een SSL-onderscheppende proxy
 ```
+
+## Lege sitemap, sinds 17-12-2026
+
+De sitemap van partners.vuzimo.com is sinds 09-12-2026 een lege lijst. Noemt hij minder dan de helft van
+wat we kennen, dan gebruikt de scraper `adressen.txt` (groeit alleen aan). Nieuwe producten worden dan niet
+gevonden en de omvangrem staat op 90% in plaats van 50%. Herstelt de sitemap, dan geldt die weer.

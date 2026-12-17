@@ -104,6 +104,8 @@ def main():
     import prijsrem
     print(prijsrem.verslag(prijsrem.pas_toe(root, OUTPUT_FILE)))
     save_xml(root, OUTPUT_FILE)
+    if not test_slug:
+        vc.onthoud_adressen(products)
 
     print(f"⏱️  Klaar in {time.time() - start:.0f}s — {len(products)} producten in de feed")
     print("\n📋 Feed-URL voor Stock Sync (Update):")
